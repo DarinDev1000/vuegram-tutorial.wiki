@@ -8,4 +8,6 @@ For simple projects, Vuex may be overkill. Passing props between components migh
 
 FYI: The instructions for the firebase console are a little outdated. It's just a little different way to get your config and such.
 
+The firebase config api key is in plain text in the build app file. I'm not sure if this is an issue.
+
 
