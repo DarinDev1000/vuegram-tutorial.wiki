@@ -4,6 +4,8 @@ Based off [this tutorial](https://savvyapps.com/blog/definitive-guide-building-w
 
 ## Notes
 
+We may want to use this instead of native firebase [vue-firestore](https://www.npmjs.com/package/vue-firestore)
+
 For simple projects, Vuex may be overkill. Passing props between components might be easier
 
 FYI: The instructions for the firebase console are a little outdated. It's just a little different way to get your config and such.
