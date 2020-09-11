@@ -4,7 +4,7 @@ Based off [this tutorial](https://savvyapps.com/blog/definitive-guide-building-w
 
 ## Notes
 
-We may want to use this instead of native firebase [vue-firestore](https://www.npmjs.com/package/vue-firestore)
+We may want to use this instead of native firebase [firestorePlugin](https://vuefire.vuejs.org/vuefire/getting-started.html)
 
 For simple projects, Vuex may be overkill. Passing props between components might be easier
 
